@@ -1,0 +1,16 @@
+Global Solution 2026.1 — Advanced Programming And Mobile Dev
+FIAP — Engenharia de Computação — 3ECR
+
+Integrantes:
+  Lucas Baraldi    — RM 555407
+  Lucas Zolla      — RM 557952
+  Vitor Pantarotto — RM 554961
+
+Projeto: Controle de Missão Espacial
+Repositório GitHub: https://github.com/lukiin-z/missao-espacial-gs2026
+
+Descrição:
+  Sistema integrado de controle de missão espacial com backend em Java/Spring Boot
+  (persistência H2 file) e aplicativo mobile React Native + TypeScript (Expo SDK 51).
+  Inclui cadastro e consulta de sensores, sistemas monitorados e alertas críticos,
+  com integração funcional via requisições POST e GET entre o mobile e a API REST.

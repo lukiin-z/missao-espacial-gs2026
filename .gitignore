@@ -1,0 +1,21 @@
+# Backend
+backend/target/
+backend/data/
+backend/.mvn/
+*.mv.db
+*.trace.db
+
+# Mobile
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
